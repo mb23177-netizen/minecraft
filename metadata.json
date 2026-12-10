@@ -1,0 +1,6 @@
+{
+  "name": "BlockCraft — Voxel Sandbox",
+  "description": "A 3D voxel sandbox survival and creative world with procedural terrain, mining, building, crafting, day-night cycle, and mobs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
